@@ -1,5 +1,5 @@
 Version 0.2
-- Enable C++14 in the project
+- Enable C++14 support
 - Add external library for logging (spdlog)
 - Faster compilation of external projects by disabling updates
 - Add variables to track external projects and dependencies properly
